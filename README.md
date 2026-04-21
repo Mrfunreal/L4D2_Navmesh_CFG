@@ -30,4 +30,4 @@ You can edit the keybinds if you want. I just happen to not use these keys for a
 4. When in a map, press PageUp to enter NavEdit mode. Unless you changed keybinds.
 </details>
 
- [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/A0A11XXM4Q)
+<a href="https://ko-fi.com/A0A11XXM4Q">  <img src="https://raw.githubusercontent.com/Mrfunreal/Various/refs/heads/main/images/Ko-Fi_smaller.png" width="50%"></a><br>
