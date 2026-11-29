@@ -2,8 +2,8 @@
 This set of CFG files will make navmesh editing in L4D2 easier.
 It contains pre-bound commands for selecting, editing, drawing lowering/raising and otherwise altering navmesh. As well as a file to toggle Population editing and assigning places easier.
 
-Check ``!Navmesh`` and ``!NavPopulationEditToggle`` to see the accumulated commands and their assigned keybinds.<br>
-Each command has an explanation on what it does. You can also change the keybinds if you want.
+Once ingame, press <kbd>PageUp</kbd> (Above the arrow keys) to turn navmesh mode on. <kbd>PageDown</kbd> will disable it again.<br>
+The console will also print all the keybinds and more tips.
 
 ⚠️ **Warning:**<br>
     !Navmesh.cfg writes a config file based on your current settings in order to not overwrite your keybinds.<br>
