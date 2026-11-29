@@ -15,19 +15,20 @@ Each command has an explanation on what it does. You can also change the keybind
 <summary>Click me to expand instructions</summary>
 
 1. Download and unpack this repo into ```steamapps\common\Left 4 Dead 2\left4dead2\cfg```.
-2. Create an autoexec file file called ```!exec.cfg``` in ```steamapps\common\Left 4 Dead 2\left4dead2\cfg``` containing the following:<br>
+2. Make sure to rename the folder to ```L4D2_Navmesh_CFG```, removing the "-Main".
+3. Create an autoexec file file called ```!exec.cfg``` in ```steamapps\common\Left 4 Dead 2\left4dead2\cfg``` containing the following:<br>
 ```
-bind home "exec L4D2_Navmesh_CFG-main/!NavPopulationEditToggle"  //Bind Home to population edit mode.
-bind pgup "exec L4D2_Navmesh_CFG-main/!Navmesh"                  //Bind PageUp to enable navmesh mode.
-bind pgdn "exec L4D2_Navmesh_CFG-main/!Navmesh_undo"             //Bind PageDown to disable navmesh mode.
+bind home "exec L4D2_Navmesh_CFG/!NavPopulationEditToggle"  //Bind Home to population edit mode.
+bind pgup "exec L4D2_Navmesh_CFG/!Navmesh"                  //Bind PageUp to enable navmesh mode.
+bind pgdn "exec L4D2_Navmesh_CFG/!Navmesh_undo"             //Bind PageDown to disable navmesh mode.
 echo "Write new config using: host_writeconfig 	!navundo_defaultbinds.cfg"
 ```
-You can edit the keybinds if you want. I just happen to not use these keys for anything yet.
+You can edit the keybinds if you want.
    
-3. add ```exec !exec.cfg``` to your launch options.
+4. add ```exec !exec.cfg``` to your launch options.
 <img src="pictures/exec.jpg"/>
   
-4. When in a map, press PageUp to enter NavEdit mode. Unless you changed keybinds.
+5. When in a map, press PageUp to enter NavEdit mode. Unless you changed keybinds.
 </details>
 
 <a href="https://ko-fi.com/A0A11XXM4Q">  <img src="https://raw.githubusercontent.com/Mrfunreal/Various/refs/heads/main/images/Ko-Fi_smaller.png" width="50%"></a><br>
