@@ -16,9 +16,9 @@ The console will also print all the keybinds and more tips.
 <details>
 <summary>Click me to expand instructions</summary>
 
-1. Download and unpack this repo via "Code > Download Zip" into ```steamapps\common\Left 4 Dead 2\left4dead2\cfg```. 
-2. Make sure to rename the folder to ```L4D2_Navmesh_CFG```, removing the "-Main".
-3. Create an autoexec file file called ```!exec.cfg``` in ```steamapps\common\Left 4 Dead 2\left4dead2\cfg``` containing the following:<br>
+1. Click "Code > Download Zip" and put it into ```steamapps\common\Left 4 Dead 2\left4dead2\cfg```.
+2. Unpack the zip and rename the folder to ```L4D2_Navmesh_CFG```, removing the "-Main".
+3. Create an autoexec file file called ```!exec.cfg``` in ```steamapps\common\Left 4 Dead 2\left4dead2\cfg```<br>It must contain the following:
 ```
 bind home "exec L4D2_Navmesh_CFG/!NavPopulationEditToggle"  //Bind Home to population edit mode.
 bind pgup "exec L4D2_Navmesh_CFG/!Navmesh"                  //Bind PageUp to enable navmesh mode.
